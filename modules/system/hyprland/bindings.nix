@@ -25,10 +25,10 @@ let
     focus_ws = ws: mkDsp "focus" "{ workspace = \"${builtins.toString ws}\" }";
     fullscreen = mkDsp "window.fullscreen" "";
     kill = mkDsp "window.kill" "";
-    move_dir = dir: mkDsp "window.move" "{ direction = \"${dir}\", follow = \"false\" }";
-    move_ws = ws: mkDsp "window.move" "{ workspace = \"${builtins.toString ws}\", follow = \"false\" }";
+    move_dir = dir: mkDsp "window.move" "{ direction = \"${dir}\", follow = false }";
+    move_ws = ws: mkDsp "window.move" "{ workspace = \"${builtins.toString ws}\", follow = false }";
     pin = mkDsp "window.pin" "";
-    resize = keepAsp: mkDsp "window.resize" "{ keep_aspect_ratio = \"${if keepAsp then "true" else "false"}\" }";
+    resize = keepAsp: mkDsp "window.resize" "{ keep_aspect_ratio = ${if keepAsp then "true" else "false"} }";
   };
 in
 {
