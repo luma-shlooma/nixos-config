@@ -27,12 +27,12 @@ in
       # Fine-grained power management. Turns off GPU when not in use.
       powerManagement.finegrained = false;
       # Use the Nvidia open source kernel module.
-      open = false;
+      open = true;
       # Enable Nvidia settings menu,
       # accessible via 'nvidia-settings'.
       nvidiaSettings = true;
       # Driver version
-      package = config.boot.kernelPackages.nvidiaPackages.stable;
+      branch = "stable";
     };
   };
 }
