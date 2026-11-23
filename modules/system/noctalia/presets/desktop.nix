@@ -5,6 +5,7 @@ let
   user = config.settings.system.user;
   # Form factor of host
   form = config.settings.hardware.form;
+  primary = config.settings.hardware.outputs.primary;
   # Home Assistant module
   ha = config.modules.homeAssistant;
   # This module's config options
