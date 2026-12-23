@@ -54,6 +54,7 @@
     ./tools/amazon-q.nix
     ./tools/antigravity.nix
     ./tools/arduino.nix
+    ./tools/ckan.nix
     ./tools/ddcutil.nix
     ./tools/docker.nix
     ./tools/easyeffects.nix
